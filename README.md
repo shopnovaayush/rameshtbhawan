@@ -1,6 +1,6 @@
-# Rajput Palace — Hotel Website
+# Ramesht Bhawan — Hotel Website
 
-A production-ready website for **Rajput Palace**, Ayodhya, Uttar Pradesh, built with
+A production-ready website for **Ramesht Bhawan**, Ayodhya, Uttar Pradesh, built with
 Next.js (App Router) + TypeScript + Tailwind CSS, backed by Supabase (free tier), and
 ready to deploy on Vercel.
 
@@ -66,7 +66,7 @@ npm start
 ```bash
 git init
 git add .
-git commit -m "Initial Rajput Palace website"
+git commit -m "Initial Ramesht Bhawan website"
 git branch -M main
 git remote add origin <your-repo-url>
 git push -u origin main
@@ -128,7 +128,7 @@ a table is empty, or a query fails. This means:
 
 ## Images
 
-There is no stock photography in this project by design (the brief asked to avoid
+Real hotel photos (exterior + entrance) are in `public/images/` and wired into the gallery in `src/lib/demo-data.ts`.
 random copyrighted images). Every image slot renders `<ImageFallback />`, which shows a
 premium placeholder until you provide a real photo URL (ideally hosted in Supabase
 Storage). Just fill in `featured_image` / `image_url` fields and photos will appear
