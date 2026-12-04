@@ -40,7 +40,9 @@ export interface BookingInquiry {
   room_type: string;
   special_request?: string | null;
   status?: BookingStatus;
+  admin_notes?: string | null;
   created_at?: string;
+  updated_at?: string;
 }
 
 export interface HotelSettings {
@@ -52,6 +54,9 @@ export interface HotelSettings {
   email: string | null;
   google_maps_url: string | null;
   description: string | null;
+  logo_url?: string | null;
+  check_in_time?: string | null;
+  check_out_time?: string | null;
   updated_at: string;
 }
 
@@ -78,4 +83,5 @@ export interface Testimonial {
   quote: string;
   location?: string | null;
   is_active: boolean;
+  created_at?: string;
 }
